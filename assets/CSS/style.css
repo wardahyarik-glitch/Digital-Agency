@@ -469,11 +469,15 @@ h1{
     width: 100% !important;
     list-style: 27.5px;
 }
-.plugin-content{
-    padding-inline: 10px;
+.plugin-content , .content-plu{
+    padding-inline: 0 !important;
 }
-    .customer-image{
+.customer-image{
         display: none;
     }
+.testimonials-section h1 {
+    width: 100%;
+    margin: 0 auto;
+}
 }
 
