@@ -266,6 +266,10 @@ h1{
     padding: 10px 31px !important;
     display: block;
 }
+.customer-content .btn:hover{ 
+    background-color: #5A7CA8 !important;
+    cursor: pointer;}
+
 .customer-content p{
     width: 80%;
 }
